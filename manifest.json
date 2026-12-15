@@ -1,7 +1,7 @@
 {
   "id": "org.ether.games",
   "name": "Games",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Browse ROM folders and discover titles for playback through configured sources in Vela.",
   "ether": {
     "protocol": 1,
@@ -196,6 +196,9 @@
               "genre"
             ],
             "search": true,
+            "searchFields": [
+              "developer"
+            ],
             "liveSearch": true
           },
           "sync": {
