@@ -6,6 +6,7 @@ import {firmware, resolve, runtimeJob} from "./runtime";
 import {homebrewJob,readHomebrew} from "./homebrew";
 import {catalogueJobPath, discoveryJob, requestCatalogue, scheduledCatalogue} from "./discovery";
 import {enrichmentJob, enrichmentJobPath, scheduledEnrichment} from "./enrichment";
+import {search, storedItem} from "./search";
 
 const browsePath = "/ether/v1/kinds/games/";
 const scanJob = "/ether/job/scan";
@@ -233,6 +234,13 @@ export function handle(req:any) {
   }
   if (req.path==="/ether/job/runtime") return runtimeJob(body);
   if (req.path===browsePath+"resolve") return resolve(body);
+  if (req.path===browsePath+"search") return reply(search(body));
+  if (req.path.startsWith(browsePath+"items/")) {
+    let id="";
+    try {id=decodeURIComponent(req.path.slice((browsePath+"items/").length));} catch {}
+    const item=storedItem(id);
+    return item ? reply(item) : {status:404,body:{error:{code:"not_found",message:"Item not found."}}};
+  }
   const screen=screenSource(req.path,body,req.headers);
   if (screen) return screen;
   return {status:404,body:{error:{code:"not_found",message:"Route not found."}}};

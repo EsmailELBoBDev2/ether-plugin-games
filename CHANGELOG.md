@@ -1,3 +1,7 @@
+## 1.1.3
+
+- Searching for a game's link or id finds that game: a Wikidata link (`wikidata.org/wiki/Q…` or `/entity/Q…`), a bare Wikidata id (`Q…`, every platform the game is on), a Homebrew Hub link (`hh.gbdev.io/game/…`), or the plugin's own ids (`wikidata-<platform>-Q…`, `homebrew-…`, `rom-…`, `platform-…`). Only games already in your library are found; the search makes no requests.
+
 ## 1.1.2
 
 - Covers are added when only IGDB or only RAWG has keys. 1.1.1 waited for keys to be saved for both.

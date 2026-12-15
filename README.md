@@ -77,6 +77,12 @@ English metadata for all supported platforms without an API key. Opening
 Games starts catalogue preparation on first use. Enabled catalogues refresh
 weekly thereafter. Folder and homebrew titles appear alongside discovery.
 
+Search finds a game by title, and also by its link or id: a Wikidata link
+(`https://www.wikidata.org/wiki/Q…` or `/entity/Q…`), a bare Wikidata id
+(`Q…`), a Homebrew Hub link (`https://hh.gbdev.io/game/…`), or the plugin's
+own ids. Link and id searches find games already in your library and make no
+requests.
+
 On Play, Ether searches your configured indexers using the Games category
 defaults (1000 and 4000) or your per-indexer category settings in
 **Sources → Indexers**. Games selects a supported payload by title and
