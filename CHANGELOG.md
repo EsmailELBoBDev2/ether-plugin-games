@@ -1,5 +1,6 @@
 ## 1.1.4
 
+- A game's developer can be opened as a list of their games in media server apps.
 - Searching for a platform's name or short name finds that platform: `SNES`, `Super Famicom`, `GBA`, `PS1`, `PSX`, `Mega Drive`, `Genesis`, `TurboGrafx-16`, `arcade` and the like, also with `games` after it. So does its Wikidata id or link.
 - Searching for a game's Wikipedia article (any language), IGDB, MobyGames, RAWG or GameFAQs page finds that game. The plugin asks Wikidata which item the link belongs to (one small request, only while the Wikidata catalogue is on), then answers with the games already in your library.
 - Searching for a scanned ROM's SHA-1 finds that ROM. ROMs are indexed by SHA-1 at the next folder scan.

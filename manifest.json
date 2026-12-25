@@ -131,7 +131,8 @@
             {
               "key": "developer",
               "type": "string",
-              "label": "Developer"
+              "label": "Developer",
+              "indexed": true
             },
             {
               "key": "license",
